@@ -1,4 +1,4 @@
-*** Welcome to the SW_project_EC463 wiki! 
+### Welcome to the SW_project_EC463 wiki! 
 This page will outline the overarching goals of the project, as well as the table of contents for the steps taken along the way.
 
 The goals of this project are as follows: for a given Twitter account:

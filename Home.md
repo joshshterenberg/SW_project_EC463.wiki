@@ -11,7 +11,7 @@ Additionally, the following will be performed for each of the _followers_ of a g
 
 This app will be a solely web-app, and will be built with the following tools: React, Bootstrap, the Twitter API, and the Google NLP toolkit. A full list of dependencies can be found in the source code. 
 
-~~~ CURRENT STATUS ~~~
+CURRENT STATUS
 
 In line with the latest updates to the rubric of this project, we have decided to leave out some of the previously defined benchmarks so that we could submit it in time. As per the latest update from the professors, the full scope of the project is as follows:
 
